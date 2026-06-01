@@ -1,0 +1,13 @@
+prefix=C:/Samiya/Task 1 (code alpha)/venv/Library
+exec_prefix=C:/Samiya/Task 1 (code alpha)/venv/Library
+libdir=C:/Samiya/Task 1 (code alpha)/venv/Library/lib
+sharedlibdir=C:/Samiya/Task 1 (code alpha)/venv/Library/lib
+includedir=C:/Samiya/Task 1 (code alpha)/venv/Library/include
+
+Name: zlib
+Description: zlib compression library
+Version: 1.3.1
+
+Requires:
+Libs: -L${libdir} -L${sharedlibdir} -lz
+Cflags: -I${includedir}
